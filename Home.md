@@ -40,6 +40,12 @@ The current repository includes:
 
 This means the repository is not only a compiler implementation. It is also the place where bytecode contracts, execution boundaries, runtime behavior, and release expectations are kept aligned.
 
+## Project Origin
+
+Semantic is an original project by [skulmakov-oss](https://github.com/skulmakov-oss).
+
+The language, toolchain, runtime boundaries, and roadmap documents are maintained as one connected repository program, so project authorship and project stewardship remain visible at repository level.
+
 ## Formal Reading Aids
 
 For readers who want a more structured or mathematical entry into the project,
