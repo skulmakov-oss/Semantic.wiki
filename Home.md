@@ -55,6 +55,7 @@ the wiki also includes:
 
 - [Formal Notes](Formal-Notes) for compact mathematical explanations of core carriers, contracts, and typed refinements
 - [Execution Model](Execution-Model) for a staged description of the path from source text to verified execution
+- [Glossary](Glossary) for short neutral definitions of project terms
 
 These pages are explanatory companions. The repository spec remains authoritative.
 
@@ -119,6 +120,7 @@ For most readers, the shortest path through the project is:
 - [Language Overview](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/LANGUAGE.md)
 - [Formal Notes](Formal-Notes)
 - [Execution Model](Execution-Model)
+- [Glossary](Glossary)
 - [Roadmap](Roadmap)
 - [Backlog](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/backlog.md)
 - [Compatibility Statement](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/compatibility_statement.md)
