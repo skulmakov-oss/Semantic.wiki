@@ -58,6 +58,9 @@ the wiki also includes:
 
 These pages are explanatory companions. The repository spec remains authoritative.
 
+- [Architecture](Architecture) for the repository’s staged technical structure
+- [Roadmap](Roadmap) for milestone reading and current development position
+
 ## Execution Path
 
 The repository’s execution story can be read as a staged pipeline:
@@ -112,11 +115,11 @@ If repository docs and the wiki ever disagree, the repository should be treated 
 For most readers, the shortest path through the project is:
 
 - [README](https://github.com/skulmakov-oss/Semantic-Language/blob/main/README.md)
-- [Architecture](https://github.com/skulmakov-oss/Semantic-Language/blob/main/ARCHITECTURE.md)
+- [Architecture](Architecture)
 - [Language Overview](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/LANGUAGE.md)
 - [Formal Notes](Formal-Notes)
 - [Execution Model](Execution-Model)
-- [Roadmap Milestones](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/milestones.md)
+- [Roadmap](Roadmap)
 - [Backlog](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/backlog.md)
 - [Compatibility Statement](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/compatibility_statement.md)
 - [v1 Readiness](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/v1_readiness.md)
