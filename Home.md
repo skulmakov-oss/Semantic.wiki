@@ -40,6 +40,16 @@ The current repository includes:
 
 This means the repository is not only a compiler implementation. It is also the place where bytecode contracts, execution boundaries, runtime behavior, and release expectations are kept aligned.
 
+## Formal Reading Aids
+
+For readers who want a more structured or mathematical entry into the project,
+the wiki also includes:
+
+- [Formal Notes](Formal-Notes) for compact mathematical explanations of core carriers, contracts, and typed refinements
+- [Execution Model](Execution-Model) for a staged description of the path from source text to verified execution
+
+These pages are explanatory companions. The repository spec remains authoritative.
+
 ## Execution Path
 
 The repository’s execution story can be read as a staged pipeline:
@@ -96,6 +106,8 @@ For most readers, the shortest path through the project is:
 - [README](https://github.com/skulmakov-oss/Semantic-Language/blob/main/README.md)
 - [Architecture](https://github.com/skulmakov-oss/Semantic-Language/blob/main/ARCHITECTURE.md)
 - [Language Overview](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/LANGUAGE.md)
+- [Formal Notes](Formal-Notes)
+- [Execution Model](Execution-Model)
 - [Roadmap Milestones](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/milestones.md)
 - [Backlog](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/backlog.md)
 - [Compatibility Statement](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/compatibility_statement.md)
