@@ -75,7 +75,8 @@ This page fills that gap in a minimal way:
 ## Related Reading
 
 - [Home](Home)
+- [Architecture](Architecture)
 - [Execution Model](Execution-Model)
 - [Formal Notes](Formal-Notes)
-- [Architecture](https://github.com/skulmakov-oss/Semantic-Language/blob/main/ARCHITECTURE.md)
-- [Roadmap Milestones](https://github.com/skulmakov-oss/Semantic-Language/blob/main/docs/roadmap/milestones.md)
+- [Glossary](Glossary)
+- [Roadmap](Roadmap)

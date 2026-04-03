@@ -172,6 +172,7 @@ bytecode handling, runtime behavior, and release validation.
 ## Related Pages
 
 - [Home](Home)
+- [Project Origin](Project-Origin)
 - [Formal Notes](Formal-Notes)
 - [Execution Model](Execution-Model)
 - [Architecture](Architecture)

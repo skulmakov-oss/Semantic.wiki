@@ -154,6 +154,8 @@ single undifferentiated language implementation.
 ## Related Pages
 
 - [Home](Home)
+- [Project Origin](Project-Origin)
 - [Formal Notes](Formal-Notes)
 - [Execution Model](Execution-Model)
+- [Glossary](Glossary)
 - [Roadmap](Roadmap)

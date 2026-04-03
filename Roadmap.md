@@ -128,3 +128,5 @@ itself.
 - [Architecture](Architecture)
 - [Project Origin](Project-Origin)
 - [Formal Notes](Formal-Notes)
+- [Execution Model](Execution-Model)
+- [Glossary](Glossary)
