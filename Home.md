@@ -46,6 +46,8 @@ Semantic is an original project by [skulmakov-oss](https://github.com/skulmakov-
 
 The language, toolchain, runtime boundaries, and roadmap documents are maintained as one connected repository program, so project authorship and project stewardship remain visible at repository level.
 
+For a fuller note, see [Project Origin](Project-Origin).
+
 ## Formal Reading Aids
 
 For readers who want a more structured or mathematical entry into the project,
