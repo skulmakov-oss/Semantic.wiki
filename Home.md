@@ -6,10 +6,8 @@ flowchart LR
     D --> E[Optimization]
     E --> F[SemCode Emit]
     F --> G[Verifier]
-
     G -->|Reject| H[Error]
     G -->|Accept| I[VM Runtime]
-
     I --> J[Execution]
     I --> K[Host Boundary]
 
