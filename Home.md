@@ -12,6 +12,7 @@ flowchart LR
 
     I --> J[Execution]
     I --> K[Host Boundary]
+
 Semantic is a language and toolchain repository centered on deterministic executable semantics.
 
 At repository level, the project brings together several layers in one place:
