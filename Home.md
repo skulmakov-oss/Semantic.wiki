@@ -1,15 +1,4 @@
 # Semantic Language Wiki
-flowchart LR
-    A[.semantic Source] --> B[Frontend]
-    B --> C[Semantic Analysis]
-    C --> D[IR Layer]
-    D --> E[Optimization]
-    E --> F[SemCode Emit]
-    F --> G[Verifier]
-    G -->|Reject| H[Error]
-    G -->|Accept| I[VM Runtime]
-    I --> J[Execution]
-    I --> K[Host Boundary]
 
 Semantic is a language and toolchain repository centered on deterministic executable semantics.
 
